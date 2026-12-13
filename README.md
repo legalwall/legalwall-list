@@ -11,8 +11,8 @@ Address lists for subscriptions in LegalWall. One address per line; subdomains a
 
 Links to subscribe:
 
-- `https://raw.githubusercontent.com/legalwall/list/main/white-list-ru.txt`
-- `https://raw.githubusercontent.com/legalwall/list/main/always-blocked-ads-and-telemetry.txt`
+- `https://raw.githubusercontent.com/legalwall/legalwall-list/main/white-list-ru.txt`
+- `https://raw.githubusercontent.com/legalwall/legalwall-list/main/always-blocked-ads-and-telemetry.txt`
 
 ## File names
 

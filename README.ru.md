@@ -11,8 +11,8 @@
 
 Ссылки для подписки:
 
-- `https://raw.githubusercontent.com/legalwall/list/main/white-list-ru.txt`
-- `https://raw.githubusercontent.com/legalwall/list/main/always-blocked-ads-and-telemetry.txt`
+- `https://raw.githubusercontent.com/legalwall/legalwall-list/main/white-list-ru.txt`
+- `https://raw.githubusercontent.com/legalwall/legalwall-list/main/always-blocked-ads-and-telemetry.txt`
 
 ## Названия файлов
 
