@@ -1,0 +1,55 @@
+# Ad networks and services that collect statistics and telemetry.
+# For Always Blocked in LegalWall. One address per line; subdomains are included.
+# Only addresses that serve ads, statistics or telemetry and nothing else: sign-in, payments,
+# links in letters and the content of sites and apps don't depend on them.
+
+# Ad networks
+doubleclick.net
+googlesyndication.com
+an.yandex.ru
+yandexadexchange.net
+adfox.ru
+adfox.yandex.ru
+adriver.ru
+ad.mail.ru
+amazon-adsystem.com
+adnxs.com
+criteo.com
+criteo.net
+taboola.com
+outbrain.com
+rubiconproject.com
+pubmatic.com
+openx.net
+smartadserver.com
+moatads.com
+adsrvr.org
+
+# Statistics of sites
+google-analytics.com
+mc.yandex.ru
+mc.yandex.com
+top-fwz1.mail.ru
+counter.yadro.ru
+scorecardresearch.com
+clarity.ms
+static.hotjar.com
+script.hotjar.com
+analytics.tiktok.com
+
+# Statistics and crash reports of apps
+app-measurement.com
+firebaselogging-pa.googleapis.com
+crashlyticsreports-pa.googleapis.com
+report.appmetrica.yandex.net
+api.amplitude.com
+api2.amplitude.com
+api.mixpanel.com
+api-js.mixpanel.com
+ingest.sentry.io
+ingest.us.sentry.io
+ingest.de.sentry.io
+
+# Telemetry of Microsoft programs
+vortex.data.microsoft.com
+events.data.microsoft.com
