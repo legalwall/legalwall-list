@@ -12,6 +12,19 @@ adfox.ru
 adfox.yandex.ru
 adriver.ru
 ad.mail.ru
+rutarget.ru
+adhigh.net
+buzzoola.com
+betweendigital.com
+digitaltarget.ru
+weborama-tech.ru
+weborama.fr
+hybrid.ai
+relap.io
+mgid.com
+otm-r.com
+utraff.com
+bidvol.com
 amazon-adsystem.com
 adnxs.com
 criteo.com
@@ -24,24 +37,63 @@ openx.net
 smartadserver.com
 moatads.com
 adsrvr.org
+adform.net
+casalemedia.com
+3lift.com
+bidswitch.net
+sharethrough.com
+lijit.com
+teads.tv
+adsafeprotected.com
+doubleverify.com
+quantserve.com
+demdex.net
+rlcdn.com
+tapad.com
+bat.bing.com
+px.ads.linkedin.com
+static.ads-twitter.com
+ct.pinterest.com
+tr.snapchat.com
 
 # Statistics of sites
 google-analytics.com
 mc.yandex.ru
 mc.yandex.com
+mc.webvisor.org
+mc.webvisor.com
 top-fwz1.mail.ru
 counter.yadro.ru
+tns-counter.ru
+counter.rambler.ru
+kraken.rambler.ru
 scorecardresearch.com
 clarity.ms
 static.hotjar.com
 script.hotjar.com
+vc.hotjar.io
 analytics.tiktok.com
+chartbeat.net
+static.chartbeat.com
+script.crazyegg.com
+cdn.mouseflow.com
+rs.fullstory.com
+edge.fullstory.com
+static.cloudflareinsights.com
+stats.wp.com
+pixel.wp.com
+browser-intake-datadoghq.com
+browser-intake-datadoghq.eu
+nr-data.net
+api.segment.io
 
 # Statistics and crash reports of apps
 app-measurement.com
 firebaselogging-pa.googleapis.com
 crashlyticsreports-pa.googleapis.com
 report.appmetrica.yandex.net
+tracker-api.vk-analytics.ru
+tracker-api.my.com
 api.amplitude.com
 api2.amplitude.com
 api.mixpanel.com
@@ -49,7 +101,14 @@ api-js.mixpanel.com
 ingest.sentry.io
 ingest.us.sentry.io
 ingest.de.sentry.io
+notify.bugsnag.com
+sessions.bugsnag.com
 
 # Telemetry of Microsoft programs
 vortex.data.microsoft.com
 events.data.microsoft.com
+browser.pipe.aria.microsoft.com
+mobile.pipe.aria.microsoft.com
+
+# Telemetry of browsers
+incoming.telemetry.mozilla.org
