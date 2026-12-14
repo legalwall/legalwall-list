@@ -2,7 +2,7 @@
 
 [Русская версия](README.ru.md)
 
-Address lists for subscriptions in LegalWall. One address per line; subdomains are included.
+Address lists for LegalWall and LegalWall Lite.
 
 | File | List in LegalWall | What it holds |
 |---|---|---|
@@ -15,6 +15,24 @@ Links to subscribe:
 - `https://raw.githubusercontent.com/legalwall/legalwall-list/main/white-list-ru.txt`
 - `https://raw.githubusercontent.com/legalwall/legalwall-list/main/white-list-ru-mobile.txt`
 - `https://raw.githubusercontent.com/legalwall/legalwall-list/main/always-blocked-ads-and-telemetry.txt`
+
+## How to add a list
+
+- **LegalWall.** Open the section named in the table and paste the link into the List address field on the Subscriptions tab. The list updates on a schedule.
+- **LegalWall Lite.** Download the file and add it with the Import… button. The list for Always Blocked is for the extended version only.
+
+## List format
+
+A list is a text file. Entries are separated by line breaks, spaces or commas. `#` starts a comment.
+
+| Entry | Meaning |
+|---|---|
+| `example.com` | The site with all its subdomains |
+| `.com` | Every site of the domain zone |
+| `!shop.example.com` | An exception: the site with its subdomains is off the list, though `example.com` is on it |
+| `203.0.113.7`, `203.0.113.0/24` | An IP address or a range of addresses |
+
+Exceptions work from version 1.0.1.
 
 ## File names
 
